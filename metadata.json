@@ -1,0 +1,5 @@
+{
+  "name": "Car Parts Warehouse Management",
+  "description": "A professional web application for managing a car parts warehouse. It includes inventory tracking, smart search, low-stock alerts, and an AI-powered assistant to help locate parts using natural language.",
+  "requestFramePermissions": []
+}
